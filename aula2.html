@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+    <script src="aula2.js" defer></script>
+    <title>Aula2.vue.js</title>
+</head>
+<body>
+    <div id="app">
+        <botao-clique mensagem="clique nesse botão"></botao-clique>
+
+        <h1>Soma: {{resultadoSoma}}</h1>
+        <input type="number" v-model="numero" @keyup.space="somar()"></input>
+
+        <form @submit.prevent="alertaMensagem()">
+            <input type="text">
+        </form>
+
+         <div v-for="item in itens">
+            <p>{{item.nome}} - {{item.preco}}</p>
+    </div>
+
+    <button @click="valorNumero -= 1">-</button>
+    <h1>{{valorNumero}}</h1>
+    <button @click="valorNumero += 1">+</button>
+
+</div>
+
+</body>
+</html>
